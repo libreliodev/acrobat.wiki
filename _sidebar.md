@@ -1,3 +1,4 @@
+* [Optimization](https://github.com/libreliodev/acrobat/wiki/Optimization)
 * [Enhancement](https://github.com/libreliodev/acrobat/wiki/Enhancement)
     * [Video Module](https://github.com/libreliodev/acrobat/wiki/Video-Module)
     * [Slide Show Module](https://github.com/libreliodev/acrobat/wiki/Slide-Show-Module)
