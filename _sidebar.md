@@ -7,3 +7,4 @@
     * [PDF Module](https://github.com/libreliodev/acrobat/wiki/PDF-Module)
     * [In App Module](https://github.com/libreliodev/acrobat/wiki/In-App-Module)
     * [Map Module](https://github.com/libreliodev/acrobat/wiki/Map-Module)
+    * [Ad Module](https://github.com/libreliodev/acrobat/wiki/Ad-module)
